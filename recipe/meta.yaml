@@ -1,5 +1,5 @@
 {% set name = "ro-json" %}
-{% set version = "1.0.6" %}
+{% set version = "1.0.7" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   # We initially released ro-json as ro_json first and it seems that pypi remembered that name?
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace("-", "_") }}-{{ version }}.tar.gz
-  sha256: 8bbf02529bf7ea3f26b00cbb2ef237616dfc904e9500391d54d467a57a936a57
+  sha256: 9a9dd8f7b56aa9b2aa4fd87214e67da18034ad95a231ed542452c9537f6fedd3
 
 build:
   noarch: python
